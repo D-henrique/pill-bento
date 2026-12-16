@@ -1,0 +1,16 @@
+{
+  "name": "Meus Remédios",
+  "prompt": "Widget para controlar os remédios do dia, cada um com um botão para marcar como tomado e desfazer, zerando todo dia. Blocos coloridos de tamanhos diferentes, ícones, textos leves, comemoração ao completar o dia, 24 temas e calendário do mês.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "clock",
+      "origin": "asked",
+      "words": "zerando todo dia",
+      "every": 1440
+    }
+  ]
+}
